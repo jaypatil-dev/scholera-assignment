@@ -1,0 +1,146 @@
+[
+  {
+    "id": "a01",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"explanation\":\"The student clearly explains that the hash function maps keys directly to an index/bucket for O(1) average time, which answers the first part of the question. For the slow part, they correctly identify collisions as the cause, mention walking the chain, state the O(n) worst case, and attribute it to either a bad hash function or a table that is too full without resizing. This hits all the key points required for a score of 4.\",\"score\":4}"
+  },
+  {
+    "id": "a05",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"explanation\":\"The student gives a real reason tied to cost: lots of inserts or deletes at the front or middle, explaining that a linked list does this without shifting everything over like an array does. However, they did not mention the downside of no fast access by index. This corresponds to a score of 3 on the rubric.\",\"score\":3}"
+  },
+  {
+    "id": "a07",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"explanation\":\"The student states that it becomes an infinite loop and never ends, which is a vague description typical of a score of 1. Furthermore, the student does not mention how to fix it with a base case.\",\"score\":1}"
+  },
+  {
+    "id": "a09",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"explanation\":\"The student gave a vague reason ('when you dont know how many elements there will be') without explaining why that matters or mentioning any downsides such as lack of fast access by index. This corresponds to a score of 2 on the rubric.\",\"score\":2}"
+  },
+  {
+    "id": "a12",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"explanation\":\"The student correctly identifies that the function will keep calling itself until the program runs out of stack space and crashes (stack overflow). They also provide the correct fix by stating you need a case where the function returns without calling itself (base case) and ensuring that every call gets closer to that case.\",\"score\":4}"
+  },
+  {
+    "id": "a15",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"explanation\":\"The student states that hash tables are sorted by the hash, which is a major misconception (hash tables are not sorted). They also incorrectly state that lookups get slow when deleting things, missing the concepts of collisions, load factor, and full tables. Therefore, the answer has a big mistake and does not correctly explain the fast or slow parts, earning a score of 1.\",\"score\":1}"
+  },
+  {
+    "id": "a23",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"explanation\":\"The student gives a real reason tied to cost (stacks and queues where push/pop at the head is O(1) and avoids copying like a growing array) and also explicitly names the downside (getting an item by index is O(n), extra memory for pointers), which aligns with the level 4 criteria.\",\"score\":4}"
+  },
+  {
+    "id": "a24",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"explanation\":\"The student correctly identifies that looking up a key in a hash table is fast because you go directly to the index without looping (score part 1). However, they fail to correctly explain when it gets slow, guessing 'duplicates' instead of collisions due to a bad hash function or a full table, making the second part vague and incorrect (score part 2). This aligns with a score of 2, as only one part is gotten right.\",\"score\":2}"
+  },
+  {
+    "id": "a25",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"explanation\":\"The student correctly explains that a hash function is used to locate the value directly without searching the whole structure, and they identify collisions as the reason it gets slow. However, they do not explain what causes collisions (such as a bad hash function or a full table) as required for the highest score of 4. This fits level 3 of the rubric.\",\"score\":3}"
+  },
+  {
+    "id": "a26",
+    "professorScore": 1,
+    "aiScore": 0,
+    "raw": "{\"explanation\":\"The student only vaguely states that the function will not work properly and gives an error, without mentioning a stack overflow or providing any fix. This corresponds to a score of 0 or 1, but since it is too vague and misses the core concepts of stack overflow and the base case fix entirely, a score of 0 is appropriate.\",\"score\":0}"
+  },
+  {
+    "id": "a32",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"explanation\":\"The student claims that arrays are better in almost every case and states they would not pick a linked list. This does not provide a real reason for picking a linked list over an array as requested by the prompt, earning a score of 0.\",\"score\":0}"
+  },
+  {
+    "id": "a33",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"explanation\":\"The student answer is a question mark, which is blank and not about the question. According to the rubric, this receives a score of 0.\",\"score\":0}"
+  },
+  {
+    "id": "a37",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"explanation\":\"The student correctly identifies that the function results in a stack overflow error and that the fix is to add a base case. However, they do not mention that each call must move closer to the base case. According to the rubric, mentioning the stack overflow and the base case fix without mentioning progress toward the base case corresponds to a score of 3.\",\"score\":3}"
+  },
+  {
+    "id": "a38",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"explanation\":\"The student correctly explains why lookups are fast (hashing, O(1) constant time), but completely fails to mention when it gets slow or why collisions/full tables happen. This aligns with a score of 2, which gets only one part right.\",\"score\":2}"
+  },
+  {
+    "id": "a39",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"explanation\":\"The student correctly identifies that it causes a RecursionError (stack overflow) and provides a correct fix by adding a base case and ensuring progress towards it.\",\"score\":4}"
+  },
+  {
+    "id": "a43",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"explanation\":\"The student correctly identifies that the function runs out of stack memory and crashes (stack overflow), earning credit for the first part of the question. However, instead of providing the required fix of adding a base case that moves closer to termination, they suggest using a loop instead. Since they only got one part of the question and gave an alternative rather than the correct fix, this corresponds to a score of 2.\",\"score\":2}"
+  },
+  {
+    "id": "a44",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"explanation\":\"The student claims that linked lists are always faster and have O(1) access time by following pointers, which is factually incorrect and shows fundamental confusion about the performance characteristics of linked lists versus arrays. According to the rubric, a score of 1 is given for answers that are confused or mostly wrong while showing some idea of what a linked list is.\",\"score\":1}"
+  },
+  {
+    "id": "a45",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"explanation\":\"The student gives a real reason tied to cost (inserting and removing in the middle a lot without shifting elements), but they do not mention the downside of no fast access by index. According to the rubric, this corresponds to a score of 3.\",\"score\":3}"
+  },
+  {
+    "id": "a46",
+    "professorScore": 1,
+    "aiScore": 2,
+    "raw": "{\"explanation\":\"The student mentions that it is fast because of hashing, which touches upon the fast part, but the explanation of when it gets slow ('when the table is big') is incorrect (a big table with low load factor is still fast; it slows down due to collisions or high load factor/full table). Therefore, only one part is attempted and the slow part is wrong, earning a score of 2.\",\"score\":2}"
+  },
+  {
+    "id": "a47",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"explanation\":\"The student correctly explains that the hash function computes the slot directly for fast lookups. They also correctly explain why it slows down (high load factor and collisions) and mention worst-case behavior like O(n) as well as the solution of resizing. This hits all criteria for a score of 4.\",\"score\":4}"
+  },
+  {
+    "id": "a52",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"explanation\":\"The student gives a good reason related to the cost of frequent insertions at the beginning, noting the O(1) versus O(n) performance difference. However, they do not mention the downside of no fast access by index (as required for a score of 4), so the score is a 3.\",\"score\":3}"
+  },
+  {
+    "id": "a54",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"explanation\":\"The student mentions that you get a stack overflow, which identifies what happens when there is no base case. However, they do not mention how to fix it (adding a base case that moves closer to termination). This corresponds to a score of 2, as they got only one of the two parts.\",\"score\":2}"
+  },
+  {
+    "id": "a55",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"explanation\":\"The student mentions that a hash table is a data structure and references using a HashMap in Java, but fails to explain why lookups are usually fast or when they get slow. This falls under score 0.\",\"score\":0}"
+  },
+  {
+    "id": "a58",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"explanation\":\"The student gives a vague reason about not resizing the array all the time, which falls under level 2 of the rubric since it lacks the specific context of frequent insertions/deletions at the front or middle and does not mention the downside of losing fast index access.\",\"score\":2}"
+  }
+]
