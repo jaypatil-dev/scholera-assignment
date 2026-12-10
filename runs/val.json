@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a03",
+    "professorScore": 1,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student's answer is fundamentally incorrect. Hash tables do not keep keys in sorted order and do not use binary search; they use a hash function to compute the index directly. Furthermore, the student completely misses the concept of hash collisions, which is the actual reason hash tables slow down.\"}"
+  },
+  {
+    "id": "a13",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly explains why hash lookups are generally fast by mentioning that the hash code goes directly to a location in memory. However, they incorrectly state that hash tables get slow when storing long strings, rather than identifying that collisions (and subsequent collision resolution) are what slow them down.\"}"
+  },
+  {
+    "id": "a16",
+    "professorScore": 2,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student correctly identifies that it causes infinite recursion and mentions the need for a base case to fix it, but misses mentioning the specific consequence of a stack overflow.\"}"
+  },
+  {
+    "id": "a17",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly identifies that hashing provides direct access without scanning, and correctly explains that collisions (two keys mapping to the same index) are what slow it down.\"}"
+  },
+  {
+    "id": "a18",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly identified that linked lists are preferred for cheap inserts and deletes compared to arrays, and provided a great real-world example along with an accurate trade-off.\"}"
+  },
+  {
+    "id": "a22",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly explains that lacking a base case causes infinite recursion leading to a stack overflow and program crash. They also provide the correct solution of adding a base case with a terminating condition and ensuring recursive steps approach it.\"}"
+  },
+  {
+    "id": "a27",
+    "professorScore": 1,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student's answer is factually incorrect. Arrays provide faster random access to elements (O(1)) compared to linked lists (O(n)), and the student incorrectly claims linked lists provide faster access.\"}"
+  },
+  {
+    "id": "a31",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly identifies that the function recurses infinitely resulting in a stack overflow, and provides the correct fix by mentioning a stopping condition (base case).\"}"
+  },
+  {
+    "id": "a34",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly explains that hashing gives the index directly for fast lookup, and identifies collisions as the primary reason it slows down. They also provide extra, accurate context about table capacity, worst-case performance, and resizing.\"}"
+  },
+  {
+    "id": "a36",
+    "professorScore": 2,
+    "aiScore": 1,
+    "raw": "{\"score\":1,\"explanation\":\"The student mentions that linked lists are dynamic and flexible, but fails to mention the key reason expected: cheap or O(1) insertions and deletions (especially in the middle of the list).\"}"
+  },
+  {
+    "id": "a40",
+    "professorScore": 3,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly identifies cheap inserts and deletes, specifically mentioning the O(1) time complexity for removing from the front of a linked list compared to the O(n) shifting required in an array.\"}"
+  },
+  {
+    "id": "a57",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student's answer is completely incorrect. A recursive function without a base case will result in infinite recursion leading to a stack overflow, not a graceful return of None. Modern languages like Python and JavaScript do not automatically add base cases or prevent recursion limits from being exceeded. The fix is to add a base case, not to write unit tests.\"}"
+  }
+]
