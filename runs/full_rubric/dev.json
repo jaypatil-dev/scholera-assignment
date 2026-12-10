@@ -1,0 +1,146 @@
+[
+  {
+    "id": "a01",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly explains both parts of the question in detail. They note that the hash function provides direct indexing for O(1) average performance, and explains that it slows down due to collisions where multiple keys map to the same bucket, leading to O(n) worst-case performance. They also correctly mention the causes (bad hash function or a full table) and implicitly reference resizing.\"}"
+  },
+  {
+    "id": "a05",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student gives a good, specific reason tied to the cost of inserts and deletes at the front (changing pointers vs. shifting elements), but does not mention the downside of no fast access by index.\"}"
+  },
+  {
+    "id": "a07",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"score\":1,\"explanation\":\"The student says the program runs forever (vague, 'infinite loop') and does not mention the stack overflow or how to fix it with a base case.\"}"
+  },
+  {
+    "id": "a09",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student gave a vague reason ('when you dont know how many elements there will be'), which corresponds to a score of 2 in the rubric because it does not explain why or how the linked list handles this better than a dynamic array.\"}"
+  },
+  {
+    "id": "a12",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly identifies that the function keeps calling itself causing the stack space to run out (stack overflow/crash). They also provide the correct fix by mentioning a base case where the function returns without calling itself, and state that each call must move closer to that case with an example.\"}"
+  },
+  {
+    "id": "a15",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"score\":1,\"explanation\":\"The student mentions hashing, but includes a major mistake by stating that hash tables are sorted. They also give an incorrect reason for why hash tables get slow (deletions rather than collisions or high load factor). According to the rubric, this falls under score 1 for having a big mistake.\"}"
+  },
+  {
+    "id": "a23",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student gives a real reason tied to cost (O(1) push/pop at the head without needing to copy/resize like an array) and explicitly names both downsides (O(n) access by index and extra memory for pointers), perfectly matching the criteria for a 4.\"}"
+  },
+  {
+    "id": "a24",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly explains the fast part (jumping straight to the index without looping), but gets the slow part wrong by guessing 'duplicates' instead of collisions and high load factors.\"}"
+  },
+  {
+    "id": "a25",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student successfully explains why hash tables are usually fast by mentioning the hash function allows direct access without searching the whole structure. They also correctly identify that collisions cause it to slow down. However, the explanation is slightly vague according to the rubric because it does not mention what causes collisions (such as a bad hash function or a full table).\"}"
+  },
+  {
+    "id": "a26",
+    "professorScore": 1,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student answer is too vague ('won't work properly and gives an error') and fails to mention a stack overflow or how to fix it with a base case.\"}"
+  },
+  {
+    "id": "a32",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student states that arrays are better in almost every case and refuses to answer when to pick a linked list, making the answer completely incorrect according to the question and rubric.\"}"
+  },
+  {
+    "id": "a33",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student answer is blank, which corresponds to a score of 0 according to the rubric.\"}"
+  },
+  {
+    "id": "a37",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student correctly identifies that the function results in a stack overflow and that the fix is adding a base case, but fails to mention that each recursive call must move closer to the base case.\"}"
+  },
+  {
+    "id": "a38",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly identifies that lookups are fast because of hashing and constant time O(1), but completely misses the second part of the question regarding when and why it gets slow.\"}"
+  },
+  {
+    "id": "a39",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly identifies that the function crashes with a RecursionError (stack overflow) due to lack of a base case, and provides a correct fix featuring a base case and progression toward it.\"}"
+  },
+  {
+    "id": "a43",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly identifies what happens (runs out of stack memory and crashes), but provides an incorrect fix by suggesting a loop instead of adding a base case. Therefore, they get only one of the two parts right.\"}"
+  },
+  {
+    "id": "a44",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"score\":1,\"explanation\":\"The student claims linked lists are 'always faster' and that you can 'get to any element in O(1) by following the pointers,' which demonstrates a fundamental misunderstanding of linked list performance (random access is O(N)). While they mention pointers, the answer is mostly confused and factually wrong regarding data structure performance.\"}"
+  },
+  {
+    "id": "a45",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student gives a good, specific reason tied to cost (inserting and removing songs in the middle without shifting), which matches the criteria for a score of 3, but they did not mention the downside of no fast access by index.\"}"
+  },
+  {
+    "id": "a46",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"score\":1,\"explanation\":\"The student mentions hashing for the fast part, but the explanation is extremely vague. For the slow part, they incorrectly state that it gets slow when the table is big, rather than explaining collisions or a high load factor, which is a significant misunderstanding.\"}"
+  },
+  {
+    "id": "a47",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly explains that the hash function maps the key directly to a slot for O(1) average time, and also covers why it slows down (high load factor and collisions). Furthermore, they correctly mention table resizing and the O(n) worst-case scenario with a terrible hash function.\"}"
+  },
+  {
+    "id": "a52",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student gives a good reason tied to cost (frequent insertions at the beginning and the O(1) vs O(n) complexity), but does not name a downside as required by the top score tier.\"}"
+  },
+  {
+    "id": "a54",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly identifies that it results in a stack overflow, but does not mention the fix (adding a base case that moves closer to termination), earning a score of 2 according to the rubric for getting only one of the two parts.\"}"
+  },
+  {
+    "id": "a55",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student answer completely misses both parts of the question, only mentioning that hash tables exist and discussing a personal project, without explaining why lookups are fast or when they become slow.\"}"
+  },
+  {
+    "id": "a58",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student gives a vague reason ('if you dont want to resize the array all the time') which is similar to saying 'it's dynamic' without fully explaining the underlying cost or mechanism as required for higher scores.\"}"
+  }
+]

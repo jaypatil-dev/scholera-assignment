@@ -2,6 +2,7 @@ import { APICallError, generateText, Output, RetryError } from "ai";
 import { z } from "zod";
 import { getModel } from "./model";
 import type { Question } from "./data";
+import { loadRubric } from "./rubric";
 
 export type GradeResult = {
   score: number | null; // 0-4, or null if we couldn't read a score
@@ -20,15 +21,23 @@ const MAX_TRIES = 2;
 // Change anything inside it, but keep the name, inputs, and return shape.
 
 export async function gradeAnswer(question: Question, answer: string): Promise<GradeResult> {
+  
+  // The professor's full rubric says what each score from 0 to 4 means. If it can't be
+  // found for this question, fall back to the one-line summary.
+  const rubric = loadRubric(question.id);
+  const criteria = rubric
+    ? `Rubric (what each score from 0 to 4 means):\n${rubric}`
+    : `What a good answer covers: ${question.rubricSummary}`;
+
   const prompt = `You are a teaching assistant grading a short answer from an intro data structures course.
 
 Question: ${question.text}
-What a good answer covers: ${question.rubricSummary}
+${criteria}
 
 Student answer:
 ${answer}
 
-Give a whole-number score from 0 to 4, and a brief explanation.`;
+Grade the answer using the rubric. Give a whole-number score from 0 to 4, and a brief explanation.`;
 
   let lastError = "";
   for (let attempt = 1; attempt <= MAX_TRIES; attempt++) {
