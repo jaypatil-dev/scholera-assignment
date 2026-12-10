@@ -1,0 +1,74 @@
+[
+  {
+    "id": "a03",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"score\":1,\"explanation\":\"The student has a major misconception, incorrectly stating that hash tables keep keys in sorted order and use binary search. This does not correctly explain hash table lookup or why they actually slow down (collisions and full tables).\"}"
+  },
+  {
+    "id": "a13",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly explains why lookups are fast (using the hash code to jump directly to a location), but gets the reason for it getting slow completely wrong, attributing it to long string values rather than collisions, a full table, or a bad hash function.\"}"
+  },
+  {
+    "id": "a16",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student identifies that it causes infinite recursion (or runs forever) and mentions that you need a base case to fix it, but misses the explanation about the call stack overflowing and the requirement that calls must move closer to the base case.\"}"
+  },
+  {
+    "id": "a17",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student correctly explains why lookup is fast by mentioning direct indexing via the hash function without scanning. They also explain the slow part (collisions where two keys map to the same index), but they do not mention what causes collisions (such as a bad hash function or a too-full table) or the worst-case complexity.\"}"
+  },
+  {
+    "id": "a18",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student gives a real reason tied to cost (lots of inserts and deletes in the middle without shifting) and also correctly names the downside of no fast access by index.\"}"
+  },
+  {
+    "id": "a22",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly identifies that the function keeps calling itself leading to a stack overflow and program crash. They also provide the correct fix by adding a base case with a return condition and specify that each recursive call must move closer to the base case (e.g., n-1).\"}"
+  },
+  {
+    "id": "a27",
+    "professorScore": 1,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student's reason is factually incorrect. Arrays provide fast access to elements via indices in O(1) time, whereas linked lists require O(n) traversal to access elements. Therefore, this answer is wrong.\"}"
+  },
+  {
+    "id": "a31",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student correctly identifies that it recurses forever leading to a stack overflow and mentions adding a stopping condition (base case) to fix it. However, they do not mention that each recursive call must move closer to the base case.\"}"
+  },
+  {
+    "id": "a34",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly explains that the hash function provides direct index access for O(1) average performance, identifies collisions and a full table as causes for slowness, mentions the O(n) worst case, and notes that resizing and good hash functions keep it fast.\"}"
+  },
+  {
+    "id": "a36",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student gives a vague reason (\\\"they're dynamic so they're more flexible\\\") without explaining why that matters or detailing specific cost advantages like insertions and deletions, and does not mention any downside.\"}"
+  },
+  {
+    "id": "a40",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student gives a good reason tied to cost (constant time removals at the front without shifting), but does not mention the downside of no fast access by index.\"}"
+  },
+  {
+    "id": "a57",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student's answer is completely wrong. A recursive function without a base case does not just return None and keep going; it causes infinite recursion leading to a stack overflow (or RecursionError).\"}"
+  }
+]
