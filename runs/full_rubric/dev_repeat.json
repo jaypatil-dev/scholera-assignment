@@ -1,0 +1,146 @@
+[
+  {
+    "id": "a01",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly explains that the hash function computes an index for direct access (O(1) average time) and thoroughly explains why it slows down due to collisions, bad hash functions, or a full table, mentioning the worst-case O(n) performance.\"}"
+  },
+  {
+    "id": "a05",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student gives a good, specific reason tied to cost (lots of inserts/deletes at the front without needing to shift elements), but they do not mention the downside of having no fast access by index.\"}"
+  },
+  {
+    "id": "a07",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"score\":1,\"explanation\":\"The student says it runs forever ('infinite loop' / 'never ends'), which is vague and misses the mechanism of a stack overflow, and provides no fix.\"}"
+  },
+  {
+    "id": "a09",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student gave a vague reason ('when you dont know how many elements there will be') which matches level 2 of the rubric, as it mentions dynamic sizing without explaining why that makes a linked list better than a dynamically sized array.\"}"
+  },
+  {
+    "id": "a12",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly identifies that the function keeps calling itself, causing the call stack to run out of space and crash (stack overflow). They also provide the correct fix by mentioning a base case where the function returns without calling itself and state that each recursive call must move closer to that base case.\"}"
+  },
+  {
+    "id": "a15",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"score\":1,\"explanation\":\"The student mentions hashing and speed, but makes a major mistake by stating that hash tables are sorted, and provides an incorrect reason for why they get slow (saying it happens when deleting things instead of mentioning collisions or a full table).\"}"
+  },
+  {
+    "id": "a23",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student provides a real reason tied to cost (O(1) push/pop at the head without needing to resize and copy like a growing array) and also explicitly mentions the downside of O(n) access time by index, completely satisfying the criteria for a score of 4.\"}"
+  },
+  {
+    "id": "a24",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly explains the fast part by noting that you go directly to the index without looping. However, they struggle with the slow part, incorrectly guessing 'duplicates' instead of explaining collisions, a bad hash function, or a full table.\"}"
+  },
+  {
+    "id": "a25",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student correctly explains why hash tables are usually fast (using a hash function to jump straight to the value instead of searching). They also mention that it gets slow due to collisions, but they do not explain what causes collisions (such as a bad hash function or a full table), making the second part slightly vague.\"}"
+  },
+  {
+    "id": "a26",
+    "professorScore": 1,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student answer is too vague, only stating that the function 'won't work properly and gives an error' without identifying the stack overflow or mentioning how to fix it with a base case.\"}"
+  },
+  {
+    "id": "a32",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student states that arrays are better and they would not pick a linked list, which is incorrect and does not answer the question.\"}"
+  },
+  {
+    "id": "a33",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student answer is blank or represents no answer provided.\"}"
+  },
+  {
+    "id": "a37",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student correctly identifies that the function keeps calling itself and results in a stack overflow error, and they provide the correct fix by adding a base case. However, they do not mention that each recursive call must move closer to the base case, which is required for a score of 4.\"}"
+  },
+  {
+    "id": "a38",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly explains the first part (why lookups are fast, using hashing and O(1) time), but completely skips the second part of the question regarding when and why hash tables get slow.\"}"
+  },
+  {
+    "id": "a39",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly identifies that the function crashes with a RecursionError (stack overflow) and provides a complete fix that includes a base case and ensures each call moves closer to it.\"}"
+  },
+  {
+    "id": "a43",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly identifies what happens (runs out of stack memory and crashes, similar to a stack overflow), which earns credit for the first part of the question. However, they do not provide the correct fix; instead of adding a base case, they suggest using a loop. Therefore, they only get one of the two required parts.\"}"
+  },
+  {
+    "id": "a44",
+    "professorScore": 1,
+    "aiScore": 1,
+    "raw": "{\"score\":1,\"explanation\":\"The student's answer is mostly confused and incorrect. They claim linked lists are always faster and that you can get to any element in O(1) time by following pointers, which contradicts how linked lists actually work (O(n) access time). It shows a very basic understanding that nodes point to each other, but the core premises are wrong.\"}"
+  },
+  {
+    "id": "a45",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student gives a good, specific reason tied to cost (inserting and removing in the middle of a music playlist without shifting elements), but fails to mention the downside of no fast access by index.\"}"
+  },
+  {
+    "id": "a46",
+    "professorScore": 1,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly identifies part of the fast part by mentioning hashing, but gets the slow part wrong by stating it gets slow when the table is big, rather than when it is too full or experiences collisions.\"}"
+  },
+  {
+    "id": "a47",
+    "professorScore": 4,
+    "aiScore": 4,
+    "raw": "{\"score\":4,\"explanation\":\"The student correctly explains that the hash function calculates the slot directly for fast lookups. They also thoroughly explain when it slows down (high load factor, collisions) and what causes it (poor hash function, full table), along with mentioning resizing and the O(n) worst-case.\"}"
+  },
+  {
+    "id": "a52",
+    "professorScore": 3,
+    "aiScore": 3,
+    "raw": "{\"score\":3,\"explanation\":\"The student gives a good, specific reason tied to cost (frequent inserts at the beginning with O(1) complexity compared to O(n) for arrays), but does not mention the downside of no fast access by index as required for a top score.\"}"
+  },
+  {
+    "id": "a54",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student correctly identifies that you get a stack overflow, but completely misses the second part of the question regarding how to fix it with a base case.\"}"
+  },
+  {
+    "id": "a55",
+    "professorScore": 0,
+    "aiScore": 0,
+    "raw": "{\"score\":0,\"explanation\":\"The student answer completely fails to explain why lookups are fast or when they get slow, only mentioning that hash tables are a data structure used in Java.\"}"
+  },
+  {
+    "id": "a58",
+    "professorScore": 2,
+    "aiScore": 2,
+    "raw": "{\"score\":2,\"explanation\":\"The student gives a vague reason ('if you dont want to resize the array all the time') which is similar to saying 'it's dynamic' or 'you don't need to know the size', without explaining the cost of shifting elements or how it works.\"}"
+  }
+]
