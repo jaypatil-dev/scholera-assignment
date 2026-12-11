@@ -10,7 +10,8 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "report": "tsx src/report.ts",
-    "injection": "tsx src/injection_check.ts"
+    "injection": "tsx src/injection_check.ts",
+    "cost": "tsx src/cost_report.ts"
   },
   "engines": {
     "node": ">=20"

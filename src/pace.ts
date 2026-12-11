@@ -10,10 +10,15 @@ const MAX_TRIES = 4;
 export const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
 // Grades one answer, waiting and retrying on errors. Returns null if every try failed.
-export async function gradeWithRetry(question: Question, answer: string): Promise<GradeResult | null> {
+// `grade` defaults to the real grader. A different one can be passed in to compare versions.
+export async function gradeWithRetry(
+  question: Question,
+  answer: string,
+  grade: typeof gradeAnswer = gradeAnswer,
+): Promise<GradeResult | null> {
   for (let attempt = 1; attempt <= MAX_TRIES; attempt++) {
     try {
-      return await gradeAnswer(question, answer);
+      return await grade(question, answer);
     } catch {
       if (attempt === MAX_TRIES) return null;
       process.stdout.write("w");
