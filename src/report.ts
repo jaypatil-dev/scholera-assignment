@@ -6,7 +6,12 @@ import { assignSplits } from "./split";
 // Prints how well a results file matches the professor, overall, by question, and by split.
 // Usage: npm run report -- runs/<change>/dev.json
 const file = process.argv[2] ?? "results/latest.json";
-const results: (Scored & { id: string; raw?: string })[] = JSON.parse(readFileSync(file, "utf8"));
+const excludeAt = process.argv.indexOf("--exclude");
+const excluded = new Set(excludeAt >= 0 ? process.argv[excludeAt + 1].split(",") : []);
+const results: (Scored & { id: string; raw?: string })[] = (
+  JSON.parse(readFileSync(file, "utf8")) as (Scored & { id: string; raw?: string })[]
+).filter((r) => !excluded.has(r.id));
+
 
 const show = process.argv.includes("--show");
 const answers = loadAnswers();
@@ -31,8 +36,7 @@ function line(label: string, m: Metrics): string {
   ].join(" ");
 }
 
-console.log(`Results: ${file}\n`);
-const all = computeMetrics(results);
+console.log(`Results: ${file}${excluded.size ? `   (leaving out ${[...excluded].join(", ")})` : ""}\n`);const all = computeMetrics(results);
 console.log(line("ALL", all));
 for (const split of ["dev", "validation", "test"] as const) {
   const rows = results.filter((r) => splitOf.get(r.id) === split);
